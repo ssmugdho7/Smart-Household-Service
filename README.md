@@ -72,4 +72,4 @@ You can explore the system using the following demo accounts:
 ## 📦 Installation
 1. Clone this repository:
    ```bash
-   git clone : https://github.com/ssmugdho7/Smart-Household-Service/tree/main
+   git clone : https://github.com/ssmugdho7/Smart-Household-Service
